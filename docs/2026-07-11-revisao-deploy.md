@@ -167,7 +167,7 @@ Este checklist organiza o pacote local preparado entre 2026-07-06 e 2026-07-11. 
   - WhatsApp only ou WhatsApp + formulario/backend.
   - Preco publico ou informado somente apos primeiro contato.
   - Disponibilidade real para novos pacientes.
-  - Bio atualizada e fotos reais do consultorio/profissional.
+  - Bio atualizada recebida de Mateus em 2026-09-14 e incorporada ao site; ver `2026-09-14-perfil-profissional.md`. Fotos reais do consultorio/profissional continuam fora dessa confirmacao.
 - Quem controla GTM/GA4/Search Console precisa validar:
   - Preview/DebugView ou Realtime.
   - Evento `whatsapp_cta_click`.

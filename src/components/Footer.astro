@@ -1,5 +1,6 @@
 ---
 import WhatsAppButton from './WhatsAppButton.astro';
+import { clinicalProfile } from '../data/clinicalProfile';
 
 const links = [
   { href: '/sobre', label: 'Sobre a Elisa' },
@@ -12,10 +13,10 @@ const links = [
 <footer class="bg-[#f3ebe2] px-6 py-12 md:px-12 lg:px-20">
   <div class="mx-auto grid max-w-7xl gap-10 border-t border-text-main/10 pt-10 lg:grid-cols-[1.15fr_0.85fr_0.8fr]">
     <div>
-      <p class="font-heading text-3xl text-text-main">Elisa Fontes</p>
-      <p class="mt-2 text-text-main/70">Psicóloga clínica · CRP 05/62794</p>
+      <p class="font-heading text-3xl text-text-main">{clinicalProfile.name}</p>
+      <p class="mt-2 text-text-main/70">Psicóloga · {clinicalProfile.credential}</p>
       <p class="mt-5 max-w-xl leading-7 text-text-main/75">
-        Atendimento presencial em Niterói e psicoterapia online para adultos e adolescentes a partir de 16 anos.
+        {clinicalProfile.approach}. Atendimento presencial em Niterói e psicoterapia online para {clinicalProfile.audience}.
       </p>
       <div class="mt-6">
         <WhatsAppButton

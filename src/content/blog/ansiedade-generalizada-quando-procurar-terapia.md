@@ -95,7 +95,7 @@ Na terapia, esse material pode ser escutado com tempo. A pressa por uma resposta
 
 ## Um Cuidado Possivel em Niteroi ou Online
 
-Elisa Fontes atende adultos e adolescentes a partir de 16 anos, com possibilidade de atendimento presencial em Sao Francisco, Niteroi, e atendimento online conforme disponibilidade e avaliacao do formato.
+Elisa Filgueiras Fontes atende jovens, adultos e idosos, com possibilidade de atendimento presencial em Sao Francisco, Niteroi, e atendimento online conforme disponibilidade e avaliacao do formato.
 
 Se a ansiedade esta ocupando espaco demais na sua rotina, voce pode conhecer a pagina sobre [psicoterapia para ansiedade](/psicoterapia-para-ansiedade/), ler tambem o conteudo principal sobre [ansiedade](/blog/ansiedade/) ou ver como funciona a [terapia online](/terapia-online/).
 

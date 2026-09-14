@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { clinicalProfile } from '../data/clinicalProfile';
 import Header from '../components/Header.astro';
 import Hero from '../components/Hero.astro';
 import ServiceCards from '../components/ServiceCards.astro';
@@ -22,7 +23,7 @@ const faqItems = [
   {
     question: 'Quem pode fazer terapia com Elisa?',
     answer:
-      'Adultos e adolescentes a partir de 16 anos que estejam buscando acompanhamento psicológico com escuta acolhedora e aprofundamento emocional.'
+      'Jovens, adultos e idosos que estejam buscando acompanhamento psicológico com abordagem psicanalítica para questões emocionais, relacionamentos e dificuldades na vida pessoal e profissional.'
   }
 ];
 
@@ -42,7 +43,7 @@ const faqSchema = {
 
 <Layout
   title="Elisa Fontes | Psicóloga em Niterói - Terapia online e presencial"
-  description="Psicóloga clínica em Niterói com atendimento online e presencial. Agende sua consulta com Elisa Fontes e encontre um espaço seguro para cuidar da sua saúde mental."
+  description={`${clinicalProfile.name}. ${clinicalProfile.description}`}
   schema={faqSchema}
   includeDefaultSchema
 >
@@ -65,8 +66,8 @@ const faqSchema = {
 
         <div class="grid gap-5 md:grid-cols-2">
           <article class="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-stone-200">
-            <h3 class="font-heading text-2xl text-text-main">Experiência clínica</h3>
-            <p class="mt-3 text-text-main/75 leading-7">38 anos cuidando de pessoas, com escuta madura e presença constante no processo terapêutico.</p>
+            <h3 class="font-heading text-2xl text-text-main">Formação e atuação clínica</h3>
+            <p class="mt-3 text-text-main/75 leading-7">Formação e atuação clínica na abordagem psicanalítica, com escuta, acolhimento e respeito à história de cada pessoa.</p>
           </article>
           <article class="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-stone-200">
             <h3 class="font-heading text-2xl text-text-main">Presencial e online</h3>
@@ -77,8 +78,8 @@ const faqSchema = {
             <p class="mt-3 text-text-main/75 leading-7">Um trabalho voltado a compreender conflitos, emoções, padrões e histórias que merecem ser escutadas com profundidade.</p>
           </article>
           <article class="rounded-3xl bg-white p-6 shadow-sm ring-1 ring-stone-200">
-            <h3 class="font-heading text-2xl text-text-main">Próximo passo claro</h3>
-            <p class="mt-3 text-text-main/75 leading-7">O visitante não precisa adivinhar o que fazer: o site conduz para conversa, contato e agendamento com muito mais clareza.</p>
+            <h3 class="font-heading text-2xl text-text-main">Saúde mental no trabalho</h3>
+            <p class="mt-3 text-text-main/75 leading-7">{clinicalProfile.workerSupport}</p>
           </article>
         </div>
       </div>

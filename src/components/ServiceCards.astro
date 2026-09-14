@@ -1,5 +1,6 @@
 ---
 import WhatsAppButton from './WhatsAppButton.astro';
+import { clinicalProfile } from '../data/clinicalProfile';
 
 const specialties = [
   {
@@ -15,10 +16,10 @@ const specialties = [
     href: '/psicanalise-e-psicoterapia',
   },
   {
-    title: 'Adolescentes +16 e adultos',
+    title: 'Saúde mental no trabalho',
     description:
-      'Atendimento para fases de transição, conflitos internos, autoestima, luto, tristeza persistente e outros desafios emocionais.',
-    href: '/psicoterapia-adolescentes',
+      'Acolhimento e acompanhamento psicológico de trabalhadores diante de estresse, sobrecarga, conflitos e dificuldades de adaptação.',
+    href: '/sobre#saúde-mental-e-bem-estar-no-trabalho',
   }
 ];
 
@@ -43,8 +44,13 @@ const steps = [
           Terapia com profundidade, acolhimento e direção.
         </h2>
         <p class="mt-5 max-w-xl text-lg leading-8 text-text-main/75">
-          O site agora deixa mais claro o que a Elisa oferece: um espaço sério e humano para quem quer entender melhor o que está vivendo e construir mais equilíbrio emocional.
+          {clinicalProfile.introduction}
         </p>
+
+        <h3 class="mt-6 font-heading text-2xl text-text-main">Atendo demandas relacionadas a:</h3>
+        <ul class="mt-4 list-disc space-y-2 pl-5 leading-7 text-text-main/75 marker:text-accent">
+          {clinicalProfile.concerns.map((concern) => <li>{concern}</li>)}
+        </ul>
 
         <div class="mt-8 rounded-3xl bg-card-bg/60 p-6">
           <h3 class="font-heading text-2xl text-text-main">Atendimento presencial e online</h3>
@@ -82,7 +88,7 @@ const steps = [
           Começar pode ser mais simples do que parece.
         </h2>
         <p class="mt-4 text-lg leading-8 text-text-main/75">
-          Em vez de deixar a pessoa perdida, a home agora orienta o próximo passo com clareza.
+          Você pode conversar sobre o atendimento, tirar dúvidas e verificar a disponibilidade antes de agendar.
         </p>
       </div>
 

@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { clinicalProfile } from '../../data/clinicalProfile';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import { bairros, regioes, getBairrosByRegiao } from '../../data/bairros';
@@ -7,8 +8,8 @@ import { bairros, regioes, getBairrosByRegiao } from '../../data/bairros';
 const pageSchema = {
   "@context": "https://schema.org",
   "@type": ["Psychologist", "LocalBusiness"],
-  "name": "Elisa Fontes - Psicóloga em Niterói",
-  "description": "Psicóloga clínica com 38 anos de experiência. Atendimento presencial em São Francisco, Niterói, e online para todo o Brasil.",
+  "name": `${clinicalProfile.name} - Psicóloga em Niterói`,
+  "description": clinicalProfile.description,
   "url": "https://elisafontes.com.br/areas-atendidas",
   "telephone": "+55-21-98744-9887",
   "address": {
@@ -112,7 +113,7 @@ const pageSchema = {
           Sobre Elisa Fontes
         </h2>
         <p class="text-text-main/70 mb-6 max-w-2xl mx-auto">
-          38 anos de experiência em psicanálise. Atende adultos e adolescentes (a partir de 16 anos) com questões de ansiedade, autoestima, relacionamentos e desenvolvimento pessoal.
+          Elisa Filgueiras Fontes, psicóloga com abordagem psicanalítica, atende jovens, adultos e idosos. Um espaço de escuta e acolhimento para questões emocionais, relacionamentos e dificuldades na vida pessoal e profissional.
         </p>
         <div class="flex flex-wrap justify-center gap-4">
           <a href="/sobre" class="text-accent underline hover:opacity-80 font-medium">Conheça Elisa →</a>

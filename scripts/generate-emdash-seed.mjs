@@ -10,25 +10,11 @@ const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const defaultSourceDir = resolve(projectRoot, 'src/content/blog');
 const defaultOutputPath = resolve(projectRoot, '.emdash/seed.json');
 
-// Snapshot of the articles that were already public when the CMS migration began.
-// New/delayed articles stay in editorial review even after their frontmatter date arrives.
-const publishedAtMigration = new Set([
-  'ansiedade',
-  'ansiedade-psicoterapia',
-  'ansiedade-sinais-mente-pedindo-cuidado',
-  'ansiedade-sintomas-fisicos',
-  'ansiedade-trabalho',
-  'autoconhecimento',
-  'como-saber-se-preciso-fazer-terapia',
-  'crise-ansiedade',
-  'medo-de-comecar-terapia',
-  'o-que-acontece-primeira-sessao-terapia',
-  'psicanalise-na-pratica',
-  'psicologo-niteroi',
-  'sobrecarga-emocional-quando-a-vida-parece-pesada-demais',
-  'terapia-online-funciona',
-  'terapia-para-adolescentes-a-partir-de-16-anos',
-]);
+// Explicit snapshot verified against production; dates alone never approve new content.
+const publicationManifest = JSON.parse(await readFile(
+  resolve(projectRoot, 'scripts/published-blog-migration.json'), 'utf8',
+));
+const publishedAtMigration = new Set(publicationManifest.slugs);
 
 const saoPauloDateFormatter = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'America/Sao_Paulo',
@@ -79,6 +65,10 @@ export async function buildSeed({ sourceDir = defaultSourceDir, now = new Date()
   const filenames = (await readdir(sourceDir))
     .filter((filename) => extname(filename) === '.md')
     .sort((a, b) => a.localeCompare(b, 'pt-BR'));
+
+  const sourceSlugs = new Set(filenames.map((filename) => basename(filename, '.md')));
+  const missing = [...publishedAtMigration].filter((slug) => !sourceSlugs.has(slug));
+  if (missing.length) throw new Error(`Published articles missing from migration: ${missing.join(', ')}`);
 
   const categories = new Map();
   const posts = [];

@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import { clinicalProfile } from '../../data/clinicalProfile';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 import WhatsAppButton from '../../components/WhatsAppButton.astro';
@@ -20,8 +21,8 @@ const bairroMapQuery = encodeURIComponent(`${bairro.name}, Niterói, RJ`);
 const locationSchema = {
   "@context": "https://schema.org",
   "@type": ["Psychologist", "LocalBusiness"],
-  "name": "Elisa Fontes - Psicóloga em Niterói",
-  "description": `Psicóloga clínica com 38 anos de experiência atendendo pacientes de ${bairro.name}, Niterói. Consultas presenciais e online.`,
+  "name": `${clinicalProfile.name} - Psicóloga em Niterói`,
+  "description": `Psicóloga com abordagem psicanalítica para jovens, adultos e idosos de ${bairro.name}, Niterói. Atendimento presencial e online.`,
   "url": `https://elisafontes.com.br/areas-atendidas/${bairro.slug}`,
   "telephone": siteContact.phoneInternational,
   "email": siteContact.email,
@@ -43,7 +44,7 @@ const locationSchema = {
   "hasCredential": {
     "@type": "EducationalOccupationalCredential",
     "credentialCategory": "Professional License",
-    "name": "CRP 05/62794"
+    "name": clinicalProfile.credential
   }
 };
 
@@ -75,7 +76,7 @@ const breadcrumbSchema = {
 
 <Layout
   title={`Psicóloga em ${bairro.name}, Niterói | Elisa Fontes`}
-  description={`Psicóloga em ${bairro.name}, Niterói. Elisa Fontes oferece atendimento psicanalítico presencial e online. 38 anos de experiência. CRP 05/62794.`}
+  description={`Psicóloga em ${bairro.name}, Niterói. Abordagem psicanalítica para jovens, adultos e idosos. Atendimento presencial e online. ${clinicalProfile.credential}.`}
   schema={[locationSchema, breadcrumbSchema]}
 >
   <Header />
@@ -100,8 +101,8 @@ const breadcrumbSchema = {
             Psicóloga em {bairro.name}
           </h1>
           <p class="text-text-main/70 text-lg max-w-2xl mb-8">
-            Elisa Fontes atende pacientes de {bairro.name} com acompanhamento psicanalítico presencial e online.
-            38 anos de experiência cuidando de pessoas. CRP 05/62794.
+            {clinicalProfile.name} atende jovens, adultos e idosos de {bairro.name} com acompanhamento psicanalítico presencial e online.
+            {clinicalProfile.credential}.
           </p>
           <WhatsAppButton
             label="Agendar consulta"
@@ -140,8 +141,8 @@ const breadcrumbSchema = {
           <p>
             Se você mora em {bairro.name} e está buscando apoio psicológico profissional, Elisa Fontes oferece
             atendimento presencial e online com abordagem psicanalítica.
-            Com 38 anos de experiência, Elisa acolhe adultos e adolescentes (a partir de 16 anos) que enfrentam
-            questões como ansiedade, autoestima, dificuldades nos relacionamentos, e outros desafios da vida cotidiana.
+            Elisa acolhe jovens, adultos e idosos que enfrentam questões emocionais, dificuldades
+            nos relacionamentos e situações que causam sofrimento na vida pessoal e profissional.
           </p>
 
           <h2>Como funciona o atendimento</h2>
@@ -168,20 +169,15 @@ const breadcrumbSchema = {
 
           <h2>Principais temas atendidos</h2>
           <ul>
-            <li>Ansiedade e transtornos de ansiedade</li>
-            <li>Depressão e falta de motivação</li>
-            <li>Autoestima e autoconhecimento</li>
-            <li>Dificuldades nos relacionamentos</li>
-            <li>Crises de pânico</li>
-            <li>Luto e perdas</li>
-            <li>Questões de identidade e sentido de vida</li>
+            {clinicalProfile.concerns.map((concern) => <li>{concern}</li>)}
           </ul>
 
           <h2>Por que escolher Elisa Fontes?</h2>
           <p>
-            Elisa tem formação pela Universidade Estácio de Sá e registro no Conselho Regional de Psicologia
-            (CRP 05/62794). Sua abordagem em psicanálise, aliada a décadas de experiência clínica, oferece
-            um espaço seguro, acolhedor e sem julgamentos para você trabalhar o que precisar.
+            {clinicalProfile.name} é psicóloga, com formação e atuação clínica na abordagem psicanalítica
+            e registro {clinicalProfile.credential}. Seu trabalho busca oferecer um espaço de escuta,
+            acolhimento e reflexão, incluindo acompanhamento psicológico de trabalhadores diante de
+            estresse, sobrecarga, conflitos e dificuldades de adaptação.
           </p>
 
           <h2>Como agendar uma consulta</h2>

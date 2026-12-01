@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 
 import { bairros } from '../data/bairros';
-import { getPublishedBlogPostsOrEmpty } from '../utils/emdash-blog';
+import { getPublishedBlogPosts } from '../utils/emdash-blog';
 import {
   buildAbsoluteUrl,
   buildSitemapUrlSetXml,
@@ -17,7 +17,21 @@ const fallbackSiteUrl = 'https://elisafontes.com.br';
 
 export const GET: APIRoute = async ({ site }) => {
   const siteUrl = site?.href ?? fallbackSiteUrl;
-  const posts = await getPublishedBlogPostsOrEmpty(undefined, 'sitemap');
+  let posts;
+  try {
+    posts = await getPublishedBlogPosts();
+  } catch {
+    // A partial 200 response could make crawlers drop every blog URL during an
+    // outage. Preserve the last successful sitemap by reporting a retryable error.
+    return new Response('Sitemap temporariamente indisponível.', {
+      status: 503,
+      headers: {
+        'Content-Type': 'text/plain; charset=utf-8',
+        'Cache-Control': 'no-store',
+        'Retry-After': '60',
+      },
+    });
+  }
   const entries = [
     ...fixedPublicRoutes.map((pathname) => ({
       loc: buildAbsoluteUrl(pathname, siteUrl),

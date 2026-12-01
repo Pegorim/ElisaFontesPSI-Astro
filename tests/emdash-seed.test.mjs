@@ -1,44 +1,51 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-
+import { cp, mkdtemp, readFile, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { buildSeed, getSaoPauloDateKey } from '../scripts/generate-emdash-seed.mjs';
 
-const beforeAugust26InSaoPaulo = new Date('2026-08-26T02:00:00.000Z');
+const manifest = JSON.parse(await readFile(new URL('../scripts/published-blog-migration.json', import.meta.url)));
+const now = new Date('2026-12-01T15:00:00Z');
 
 test('uses the calendar date in São Paulo for publication decisions', () => {
-  assert.equal(getSaoPauloDateKey(beforeAugust26InSaoPaulo), '2026-08-25');
-  assert.equal(getSaoPauloDateKey(new Date('2026-08-26T15:00:00.000Z')), '2026-08-26');
+  assert.equal(getSaoPauloDateKey(new Date('2026-08-26T02:00:00Z')), '2026-08-25');
+  assert.equal(getSaoPauloDateKey(new Date('2026-08-26T15:00:00Z')), '2026-08-26');
 });
 
-test('migrates every article and keeps future articles as drafts', async () => {
-  const seed = await buildSeed({ now: beforeAugust26InSaoPaulo });
-  const posts = seed.content.posts;
-  const drafts = posts.filter((post) => post.status === 'draft').map((post) => post.slug).sort();
-
-  assert.equal(posts.length, 21);
-  assert.equal(posts.filter((post) => post.status === 'published').length, 15);
-  assert.deepEqual(drafts, [
-    'ansiedade-insonia',
-    'autoestima',
-    'crise-de-panico',
-    'luto-e-perdas',
-    'relacionamentos-e-limites',
-    'tristeza-ou-depressao',
-  ]);
-
+test('preserves all 31 verified public URLs, article content and local cover images', async () => {
+  const { content: { posts } } = await buildSeed({ now });
+  assert.deepEqual(posts.filter(p => p.status === 'published').map(p => p.slug).sort(), manifest.slugs);
+  assert.equal(manifest.slugs.length, 31);
   for (const post of posts) {
     assert.ok(post.data.title);
     assert.ok(post.data.description);
-    assert.match(post.data.publication_date, /^\d{4}-\d{2}-\d{2}T12:00:00\.000Z$/);
-    assert.ok(Array.isArray(post.data.content));
     assert.ok(post.data.content.length > 0);
+    assert.match(post.data.publication_date, /^\d{4}-\d{2}-\d{2}T12:00:00\.000Z$/);
     assert.equal(post.bylines[0].byline, 'byline:elisa-fontes');
+    if (post.data.image_url?.startsWith('/')) {
+      const image = await readFile(new URL(`../public${post.data.image_url}`, import.meta.url));
+      assert.ok(image.length > 0, post.slug);
+    }
   }
 });
 
-test('keeps articles that need editorial review as drafts after their planned date', async () => {
-  const seed = await buildSeed({ now: new Date('2026-08-26T15:00:00.000Z') });
-  const post = seed.content.posts.find((entry) => entry.slug === 'ansiedade-insonia');
+test('unknown new articles stay drafts even after their planned date', async () => {
+  const sourceDir = await mkdtemp(join(tmpdir(), 'elisa-seed-test-'));
+  await cp(new URL('../src/content/blog/', import.meta.url), sourceDir, { recursive: true });
+  const article = await readFile(join(sourceDir, 'ansiedade.md'), 'utf8');
+  await writeFile(join(sourceDir, 'unapproved-article.md'), article);
+  const seed = await buildSeed({ sourceDir, now });
+  assert.equal(seed.content.posts.find(p => p.slug === 'unapproved-article').status, 'draft');
+  assert.equal(seed.content.posts.filter(p => p.status === 'published').length, 31);
+});
 
-  assert.equal(post.status, 'draft');
+test('refuses incomplete migration rather than silently dropping public articles', async () => {
+  const sourceDir = await mkdtemp(join(tmpdir(), 'elisa-empty-seed-test-'));
+  await assert.rejects(buildSeed({ sourceDir, now }), /Published articles missing from migration/);
+});
+
+test('future publication dates remain private even for allowlisted articles', async () => {
+  const seed = await buildSeed({ now: new Date('2026-08-26T02:00:00Z') });
+  assert.equal(seed.content.posts.find(p => p.slug === 'ansiedade-generalizada-quando-procurar-terapia').status, 'draft');
 });

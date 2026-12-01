@@ -1,5 +1,6 @@
 ---
 import WhatsAppButton from './WhatsAppButton.astro';
+import { clinicalProfile } from '../data/clinicalProfile';
 ---
 
 <section class="relative isolate overflow-hidden bg-[#f7efe7]">
@@ -23,9 +24,9 @@ import WhatsAppButton from './WhatsAppButton.astro';
       </h1>
 
       <p class="mt-6 text-lg leading-8 text-text-main/80 md:text-xl">
-        Elisa Fontes oferece psicoterapia com escuta acolhedora, profundidade e experiência clínica.
-        Um atendimento pensado para adultos e adolescentes a partir de 16 anos que estão lidando com
-        ansiedade, sobrecarga emocional, conflitos internos e momentos de mudança.
+        Elisa Filgueiras Fontes oferece atendimento psicológico com abordagem psicanalítica para
+        jovens, adultos e idosos. Um espaço de escuta, acolhimento e reflexão sobre questões
+        emocionais, relacionamentos e dificuldades na vida pessoal e profissional.
       </p>
 
       <div class="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap">
@@ -43,8 +44,8 @@ import WhatsAppButton from './WhatsAppButton.astro';
       </div>
 
       <ul class="mt-8 grid gap-3 text-sm text-text-main/80 md:grid-cols-3 md:text-base">
-        <li class="rounded-2xl bg-white/80 px-4 py-3 shadow-sm ring-1 ring-black/5">CRP 05/62794</li>
-        <li class="rounded-2xl bg-white/80 px-4 py-3 shadow-sm ring-1 ring-black/5">38 anos cuidando de pessoas</li>
+        <li class="rounded-2xl bg-white/80 px-4 py-3 shadow-sm ring-1 ring-black/5">{clinicalProfile.credential}</li>
+        <li class="rounded-2xl bg-white/80 px-4 py-3 shadow-sm ring-1 ring-black/5">{clinicalProfile.approach}</li>
         <li class="rounded-2xl bg-white/80 px-4 py-3 shadow-sm ring-1 ring-black/5">Sessões online e presenciais</li>
       </ul>
     </div>
@@ -54,15 +55,16 @@ import WhatsAppButton from './WhatsAppButton.astro';
         <div class="overflow-hidden rounded-[1.5rem] bg-card-bg">
           <img
             src="/images/profile.jpg"
-            alt="Elisa Fontes, psicóloga clínica"
+            alt={`${clinicalProfile.name}, psicóloga clínica`}
             class="aspect-[4/5] w-full object-cover"
           />
         </div>
 
         <div class="px-2 pb-2 pt-5">
-          <p class="font-heading text-2xl text-text-main">Elisa Fontes</p>
+          <p class="font-heading text-2xl text-text-main">{clinicalProfile.name}</p>
           <p class="mt-2 text-text-main/75">
-            Psicóloga clínica com abordagem em psicanálise, atendimento humanizado e foco em escuta real.
+            Psicóloga | {clinicalProfile.approach}<br />
+            Atendimento: {clinicalProfile.audience}.
           </p>
           <div class="mt-4 rounded-2xl bg-primary-bg px-4 py-3 text-sm text-text-main/80">
             Primeiros passos com leveza: você chama no WhatsApp, conta brevemente o que está vivendo e recebe orientação sobre o atendimento.

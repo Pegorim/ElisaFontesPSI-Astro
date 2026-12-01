@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { safeJsonLdSerialize } from 'emdash/page';
 import { siteContact } from '../data/site';
+import { clinicalProfile } from '../data/clinicalProfile';
 
 interface Props {
 	title: string;
@@ -15,7 +16,7 @@ interface Props {
 
 const {
     title,
-    description = "Elisa Fontes, psicóloga clínica em Niterói, RJ. Atendimento presencial e online. Agende sua consulta e comece sua jornada de autoconhecimento.",
+    description = `${clinicalProfile.name}. ${clinicalProfile.description}`,
     image = "/images/profile.jpg",
     schema,
     includeDefaultSchema = false,
@@ -33,12 +34,13 @@ const shouldLoadAnalytics = import.meta.env.PROD && isProductionHostname && !isP
 const defaultSchema = {
     "@context": "https://schema.org",
     "@type": ["Psychologist", "LocalBusiness"],
-    "name": "Elisa Fontes",
+    "name": clinicalProfile.name,
+    "alternateName": "Elisa Fontes",
     "givenName": "Elisa",
-    "familyName": "Fontes",
+    "familyName": "Filgueiras Fontes",
     "jobTitle": "Psicóloga Clínica",
     "medicalSpecialty": "Psychology",
-    "description": "Psicóloga clínica em Niterói com 38 anos de experiência cuidando de pessoas. Atendimento presencial e online.",
+    "description": clinicalProfile.description,
     "url": "https://elisafontes.com.br",
     "telephone": siteContact.phoneInternational,
     "email": siteContact.email,
@@ -68,11 +70,11 @@ const defaultSchema = {
             "name": "Brasil"
         }
     ],
-    "knowsAbout": ["Psicanálise", "Ansiedade", "Depressão", "Terapia Online", "Psicologia Clínica"],
+    "knowsAbout": ["Psicanálise", "Psicologia Clínica", ...clinicalProfile.concerns],
     "hasCredential": {
         "@type": "EducationalOccupationalCredential",
         "credentialCategory": "Professional License",
-        "name": "CRP 05/62794"
+        "name": clinicalProfile.credential
     }
 };
 

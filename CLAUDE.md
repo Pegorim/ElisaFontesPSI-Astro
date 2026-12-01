@@ -10,14 +10,14 @@ npm run build    # Build for production to ./dist/
 npm run preview  # Preview production build locally
 ```
 
-Requires Node.js >= 20.0.0.
+Requires Node.js 22.12–22.x.
 
 ## Architecture
 
-This is a psychology practice website built with **Astro 5** and **Tailwind CSS 4**.
+This is a psychology practice website built with **Astro 7** and **Tailwind CSS 4**.
 
 ### Tech Stack
-- Astro 5 with static site generation
+- Astro 7 SSR with Node adapter and Emdash CMS
 - Tailwind CSS 4 via Vite plugin (configured in `astro.config.mjs`)
 - TypeScript with strict config
 
@@ -29,7 +29,7 @@ This is a psychology practice website built with **Astro 5** and **Tailwind CSS 
 - `src/styles/global.css` - Theme variables and global styles
 
 ### Content Collections
-Defined in `src/content/config.ts`:
+Local pages are defined in `src/content.config.ts`; blog entries use the live Emdash collection in `src/live.config.ts`:
 - **blog** - Blog posts with title, description, pubDate, image (optional), category
 - **pages** - Static pages with title and optional description
 
@@ -48,3 +48,7 @@ Site content is in Brazilian Portuguese (pt-BR).
 4. Make every task and code change you do as simple as possible. We want to avoid making any massive or complex changes. Every change should impact as little code as possible. Everything is about simplicity.
 5. Maintain a documentation file that describes how the architecture of the app works inside and out.
 6. Never speculate about code you have not opened. If the user references a specific file, you MUST read the file before answering. Make sure to investigate and read relevant files BEFORE answering questions about the codebase. Never make any claims about code before investigating unless you are certain of the correct answer - give grounded and hallucination-free answers.
+
+## CMS deployment and migration
+
+See `docs/emdash-deployment.md` for infrastructure, bootstrap/readiness and production parity. `npm test`, `npm run check` and `npm run build:local` validate locally without production credentials. Do not deploy the CMS branch as a Static Site.

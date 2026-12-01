@@ -3,7 +3,7 @@ title: "Familia, Culpa e Expectativas: Como a Terapia Ajuda a Organizar Conflito
 description: "Entenda como culpa, expectativas familiares e conflitos antigos podem pesar na vida adulta, e como a terapia pode ajudar a nomear limites e escolhas."
 pubDate: 2026-08-31
 category: "RELACIONAMENTOS"
-image: "/images/blog-grupo.jpg"
+image: "/images/blog-optimized/blog-grupo.webp"
 ---
 
 Familia pode ser lugar de cuidado, memoria, pertencimento e apoio. Mas tambem pode ser lugar de cobrancas, silencios, comparacoes, culpas e expectativas que continuam pesando mesmo depois que a pessoa cresce.

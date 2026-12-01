@@ -3,7 +3,7 @@ title: "Quando o Trabalho Vira Fonte de Ansiedade: Como Reconhecer"
 description: "52% dos brasileiros sentem ansiedade no trabalho. Descubra os sinais de que seu emprego está afetando sua saúde mental e o que fazer a respeito."
 pubDate: 2025-01-22
 category: "ANSIEDADE"
-image: "/images/blog-ansiedade.jpg"
+image: "/images/blog-optimized/blog-ansiedade.webp"
 ---
 
 Domingo à noite. Você deveria estar descansando, mas já sente aquele aperto no peito pensando na segunda-feira. As horas passam e o sono não vem. A cabeça não para de listar tudo o que precisa fazer, os e-mails que vão chegar, a reunião que pode dar errado.

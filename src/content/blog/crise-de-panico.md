@@ -3,7 +3,7 @@ title: "Crise de Panico: Entendendo o Medo do Corpo Perder o Controle"
 description: "Entenda o que pode acontecer em uma crise de panico, por que os sintomas assustam tanto e quando procurar acompanhamento psicologico."
 pubDate: 2026-08-31
 category: "ANSIEDADE"
-image: "/images/blog-crise.jpg"
+image: "/images/blog-optimized/blog-crise.webp"
 ---
 
 Uma crise de panico pode ser uma experiencia muito assustadora. O coracao acelera, a respiracao muda, o peito aperta, o corpo treme, a cabeca parece sair do lugar e uma sensacao intensa de perigo toma conta da pessoa.

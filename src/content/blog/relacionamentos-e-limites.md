@@ -3,7 +3,7 @@ title: "Relacionamentos e Limites: Por Que Dizer Nao Pode Ser Tao Dificil"
 description: "Entenda por que estabelecer limites pode gerar culpa, medo ou conflito, e como a terapia pode ajudar a reconhecer relacoes mais cuidadosas."
 pubDate: 2026-08-31
 category: "RELACIONAMENTOS"
-image: "/images/blog-grupo.jpg"
+image: "/images/blog-optimized/blog-grupo.webp"
 ---
 
 Dizer "nao" parece simples quando olhamos de fora. Bastaria explicar, recusar, escolher outro caminho ou pedir espaco. Mas, na vida real, muitas pessoas sentem culpa, medo, ansiedade ou vergonha quando precisam colocar um limite.

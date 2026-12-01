@@ -3,7 +3,7 @@ title: "Psicanalise na Pratica: O Que Muda na Forma de Escutar a Sua Historia"
 description: "Entenda, em linguagem simples, como a psicanalise influencia a escuta clinica e por que a terapia nao precisa oferecer respostas prontas para ser transformadora."
 pubDate: 2026-08-05
 category: "PSICANALISE"
-image: "/images/blog-terapia.jpg"
+image: "/images/blog-optimized/blog-terapia.webp"
 ---
 
 Quando alguem pensa em comecar terapia, e comum buscar uma resposta direta: "o que eu faco para parar de sentir isso?". A pergunta e compreensivel. Quem sofre quer alivio, direcao e um jeito de organizar o que esta acontecendo.

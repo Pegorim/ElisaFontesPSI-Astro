@@ -3,7 +3,7 @@ title: "Sobrecarga Emocional: Quando a Vida Parece Pesada Demais"
 description: "Entenda sinais de sobrecarga emocional, por que ela pode aparecer na rotina e quando a terapia pode ajudar a escutar esse peso com cuidado."
 pubDate: 2026-08-19
 category: "SOBRECARGA EMOCIONAL"
-image: "/images/blog-conversa.jpg"
+image: "/images/blog-optimized/blog-conversa.webp"
 ---
 
 Tem dias em que a pessoa nao esta exatamente em crise, mas tambem nao esta bem. Acorda cansada, responde mensagens no automatico, resolve problemas pequenos com um esforco enorme e sente que qualquer nova demanda pode ser demais.

@@ -3,7 +3,7 @@ title: "Ansiedade e Insonia: Por Que os Pensamentos Aceleram a Noite"
 description: "Entenda a relacao entre ansiedade e insonia, por que a mente parece acelerar quando voce deita e quando procurar ajuda profissional."
 pubDate: 2026-08-26
 category: "ANSIEDADE"
-image: "/images/blog-ansiedade.jpg"
+image: "/images/blog-optimized/blog-ansiedade.webp"
 ---
 
 Voce passa o dia inteiro resolvendo coisas, respondendo mensagens, trabalhando, cuidando da casa, da familia ou dos estudos. Quando finalmente chega a hora de descansar, o corpo deita, mas a mente parece ligar outra vez.

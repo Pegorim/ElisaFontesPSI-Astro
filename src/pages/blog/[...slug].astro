@@ -5,6 +5,7 @@ import Footer from '../../components/Footer.astro';
 import BlogCTA from '../../components/BlogCTA.astro';
 import { getCollection, render } from 'astro:content';
 import { isPublishedPost } from '../../utils/blog';
+import blogImages from '../../data/blogImages.json';
 
 export async function getStaticPaths() {
   const posts = (await getCollection('blog')).filter(isPublishedPost);
@@ -132,6 +133,8 @@ const breadcrumbSchema = {
           <img
             src={post.data.image}
             alt={post.data.title}
+            {...blogImages[post.data.image as keyof typeof blogImages]}
+            decoding="async"
             class="w-full h-auto"
           />
         </div>

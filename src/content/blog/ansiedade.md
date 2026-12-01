@@ -3,7 +3,7 @@ title: "Ansiedade: Guia Completo - Sintomas, Causas e Tratamento"
 description: "Entenda o que é ansiedade, reconheça os sintomas físicos e psicológicos, descubra as causas e conheça os tratamentos mais eficazes."
 pubDate: 2025-01-22
 category: "ANSIEDADE"
-image: "/images/blog-ansiedade.jpg"
+image: "/images/blog-optimized/blog-ansiedade.webp"
 ---
 
 Você já sentiu o coração acelerar antes de uma apresentação importante? Ou ficou com as mãos suadas antes de uma conversa difícil? Isso é ansiedade — uma resposta natural do nosso corpo a situações de desafio ou perigo.

@@ -3,7 +3,7 @@ title: "Burnout e Esgotamento: Quando o Trabalho Invade a Vida Inteira"
 description: "Entenda sinais de burnout e esgotamento emocional, como o trabalho pode ocupar espacos demais da vida e quando procurar ajuda profissional."
 pubDate: 2026-08-31
 category: "SAUDE MENTAL"
-image: "/images/anxiety-content.jpg"
+image: "/images/blog-optimized/anxiety-content.webp"
 ---
 
 O trabalho pode organizar a rotina, sustentar projetos, trazer reconhecimento e fazer parte importante da identidade de uma pessoa. Mas ele tambem pode ocupar espacos demais. Aos poucos, a mente continua trabalhando depois do expediente, o corpo nao descansa, a vida pessoal encolhe e a pessoa passa a sentir que esta sempre devendo alguma coisa.

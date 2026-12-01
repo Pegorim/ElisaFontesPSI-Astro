@@ -3,7 +3,7 @@ title: "Saude Mental no Fim do Ano: Cansaco, Cobrancas e Balancos Internos"
 description: "Entenda por que o fim do ano pode intensificar cansaco, ansiedade, culpa e comparacoes, e como atravessar esse periodo com mais cuidado emocional."
 pubDate: 2026-08-31
 category: "SAUDE MENTAL"
-image: "/images/blog-conversa.jpg"
+image: "/images/blog-optimized/blog-conversa.webp"
 ---
 
 O fim do ano costuma chegar com uma mistura estranha. Por um lado, existe a expectativa de descanso, encontros, festas, fechamento de ciclos e planos novos. Por outro, muita gente chega a dezembro exausta, irritada, ansiosa ou com a sensacao de que deveria ter feito mais.

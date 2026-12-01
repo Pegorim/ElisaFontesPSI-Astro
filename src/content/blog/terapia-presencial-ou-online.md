@@ -3,7 +3,7 @@ title: "Terapia Presencial ou Online: Como Escolher o Melhor Formato Para Voce"
 description: "Entenda diferencas entre terapia presencial e online, quais criterios observar e como escolher um formato que caiba na sua rotina e no seu momento."
 pubDate: 2026-08-31
 category: "TERAPIA ONLINE"
-image: "/images/blog-terapia.jpg"
+image: "/images/blog-optimized/blog-terapia.webp"
 ---
 
 Escolher entre terapia presencial ou online nao precisa ser uma decisao perfeita desde o inicio. Muitas pessoas chegam a essa duvida porque querem comecar, mas nao sabem qual formato combina melhor com sua rotina, sua privacidade, seu jeito de falar e o momento que estao vivendo.

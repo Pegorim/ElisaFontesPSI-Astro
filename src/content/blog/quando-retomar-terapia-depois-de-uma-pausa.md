@@ -3,7 +3,7 @@ title: "Quando Retomar a Terapia Depois de Uma Pausa"
 description: "Entenda sinais de que pode ser hora de retomar a terapia, como voltar depois de um intervalo e quais perguntas levar para a primeira conversa."
 pubDate: 2026-08-31
 category: "PRIMEIRA CONSULTA"
-image: "/images/blog-conversa.jpg"
+image: "/images/blog-optimized/blog-conversa.webp"
 ---
 
 Fazer uma pausa na terapia pode acontecer por muitos motivos. Mudanca de rotina, trabalho, viagem, questoes financeiras, falta de horario, dificuldade de continuar falando, sensacao de melhora, cansaco do processo ou simplesmente a vida ficando cheia demais.

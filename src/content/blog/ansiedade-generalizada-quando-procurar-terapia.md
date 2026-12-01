@@ -3,7 +3,7 @@ title: "Ansiedade Generalizada: Quando Procurar Terapia?"
 description: "Entenda sinais de ansiedade constante, quando ela comeca a limitar a rotina e como a psicoterapia pode ajudar com escuta e cuidado."
 pubDate: 2026-08-31
 category: "ANSIEDADE"
-image: "/images/blog-ansiedade.jpg"
+image: "/images/blog-optimized/blog-ansiedade.webp"
 ---
 
 Sentir ansiedade em alguns momentos faz parte da vida. Ela pode aparecer antes de uma decisao importante, em uma fase de mudanca, diante de uma preocupacao real ou quando algo exige mais atencao. O problema comeca quando a ansiedade deixa de ser pontual e passa a acompanhar quase todos os dias.

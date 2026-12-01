@@ -3,7 +3,7 @@ title: "Atendimento Psicologico em Sao Francisco, Niteroi: Localizacao e Como Ch
 description: "Veja como pensar a escolha de atendimento psicologico em Sao Francisco, Niteroi, o que observar na localizacao e quais duvidas levar antes de agendar."
 pubDate: 2026-08-31
 category: "PSICOLOGIA EM NITEROI"
-image: "/images/blog-terapia.jpg"
+image: "/images/blog-optimized/blog-terapia.webp"
 ---
 
 Escolher onde fazer terapia nao e apenas uma questao de endereco. A localizacao pode influenciar a continuidade do processo, a tranquilidade para chegar ao consultorio e a possibilidade de sustentar encontros regulares ao longo do tempo.

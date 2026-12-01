@@ -3,7 +3,7 @@ title: "Luto e Perdas: Por Que Algumas Dores Precisam Ser Elaboradas Com Tempo"
 description: "Entenda por que o luto nao segue uma linha reta, quais formas de perda podem atravessar a vida e quando a terapia pode oferecer um espaco de elaboracao."
 pubDate: 2026-08-31
 category: "LUTO"
-image: "/images/blog-conversa.jpg"
+image: "/images/blog-optimized/blog-conversa.webp"
 ---
 
 Algumas perdas mudam o jeito como a vida se organiza. A ausencia de alguem, o fim de uma relacao, uma mudanca brusca, uma despedida, uma expectativa que nao se realiza ou uma fase que termina podem abrir um vazio dificil de nomear.

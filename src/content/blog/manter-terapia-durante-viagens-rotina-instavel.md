@@ -3,7 +3,7 @@ title: "Como Manter o Processo Terapeutico Durante Viagens e Rotina Instavel"
 description: "Veja como preservar a continuidade da terapia em fases de viagem, mudancas de agenda e rotina instavel, sem tratar o cuidado como algo que so cabe em semanas perfeitas."
 pubDate: 2026-08-31
 category: "TERAPIA ONLINE"
-image: "/images/blog-terapia.jpg"
+image: "/images/blog-optimized/blog-terapia.webp"
 ---
 
 Manter um processo terapeutico nem sempre acontece dentro de uma rotina organizada. Ha fases em que a agenda muda, viagens aparecem, o trabalho exige mais, a familia precisa de cuidado, a casa esta em transicao ou a vida simplesmente fica menos previsivel.

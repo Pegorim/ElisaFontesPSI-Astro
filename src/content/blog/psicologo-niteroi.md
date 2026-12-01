@@ -3,7 +3,7 @@ title: "Psicologa em Niteroi: Como Escolher uma Profissional para Comecar Terapi
 description: "Veja criterios praticos para escolher uma psicologa em Niteroi, o que perguntar antes da primeira sessao e como avaliar se o atendimento faz sentido para voce."
 pubDate: 2026-07-08
 category: "PSICOTERAPIA"
-image: "/images/blog-terapia.jpg"
+image: "/images/blog-optimized/blog-terapia.webp"
 ---
 
 Procurar uma psicologa em Niteroi pode parecer simples no inicio: basta pesquisar, escolher um nome e marcar horario. Mas, quando a decisao envolve falar de assuntos intimos, criar confianca e iniciar um processo de cuidado emocional, a escolha merece um pouco mais de atencao.

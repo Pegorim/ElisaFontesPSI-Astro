@@ -3,7 +3,7 @@ title: "Como Saber se Eu Preciso Fazer Terapia?"
 description: "Entenda sinais de que a terapia pode ajudar, quando procurar apoio profissional e como dar o primeiro passo com mais tranquilidade."
 pubDate: 2026-07-01
 category: "PSICOTERAPIA"
-image: "/images/blog-conversa.jpg"
+image: "/images/blog-optimized/blog-conversa.webp"
 ---
 
 Muita gente pensa em fazer terapia só quando a vida chega a um ponto limite. Mas a terapia não precisa começar apenas em uma crise. Ela também pode ser um espaço para entender melhor o que você sente, organizar pensamentos, atravessar mudanças e construir uma relação mais cuidadosa consigo mesmo.

@@ -3,7 +3,7 @@ title: "Autoestima e Autocritica: Quando a Cobranca Interna Passa do Limite"
 description: "Entenda a diferenca entre desejo de melhorar e autocritica excessiva, e quando a terapia pode ajudar a construir uma relacao mais cuidadosa consigo."
 pubDate: 2026-08-31
 category: "AUTOESTIMA"
-image: "/images/blog-ajuda.jpg"
+image: "/images/blog-optimized/blog-ajuda.webp"
 ---
 
 Existe uma diferenca importante entre querer crescer e viver se atacando por dentro. Uma coisa e reconhecer que algo pode melhorar. Outra e transformar cada erro, atraso, limite ou dificuldade em prova de que voce nao e suficiente.

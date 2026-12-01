@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { isPublishedPost } from '../utils/blog';
+import blogImages from '../data/blogImages.json';
 
 interface Props {
   limit?: number;
@@ -39,15 +40,25 @@ const formatDate = (date: Date) => {
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
       {posts.map((post: any) => (
         <article class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group">
-            <!-- Image Placeholder if real image not available -->
             <div class="h-48 bg-card-bg relative overflow-hidden">
-                <div class="absolute inset-0 bg-accent/10 group-hover:bg-accent/0 transition-colors"></div>
-                <!-- We can use the image from frontmatter if we had real paths, for now using a colored block or icon -->
+                {post.data.image ? (
+                  <a href={`/blog/${post.slug}`} class="block w-full h-full" tabindex="-1" aria-hidden="true">
+                    <img
+                      src={post.data.image}
+                      alt=""
+                      {...blogImages[post.data.image as keyof typeof blogImages]}
+                      loading="lazy"
+                      decoding="async"
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </a>
+                ) : (
                  <div class="w-full h-full flex items-center justify-center text-accent/20">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
                     </svg>
                  </div>
+                )}
             </div>
             
             <div class="p-6">

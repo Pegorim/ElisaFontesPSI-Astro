@@ -3,7 +3,7 @@ title: "Medo de Comecar Terapia: Duvidas Comuns Antes da Primeira Conversa"
 description: "Entenda por que o medo de comecar terapia e comum, quais duvidas costumam aparecer antes da primeira sessao e como dar esse passo com menos cobranca."
 pubDate: 2026-08-04
 category: "PRIMEIRA CONSULTA"
-image: "/images/blog-conversa.jpg"
+image: "/images/blog-optimized/blog-conversa.webp"
 ---
 
 Pensar em comecar terapia pode trazer alivio e medo ao mesmo tempo. De um lado, existe a vontade de falar, entender o que esta acontecendo e encontrar um espaco de cuidado. Do outro, podem aparecer vergonha, duvida, receio de nao saber o que dizer ou medo de mexer em assuntos que estavam guardados ha muito tempo.

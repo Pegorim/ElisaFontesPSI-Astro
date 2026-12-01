@@ -3,7 +3,7 @@ title: "Mudancas de Vida: Por Que Transicoes Mexem Tanto Com a Gente"
 description: "Entenda por que mudancas de vida podem despertar ansiedade, luto, culpa e inseguranca, e como a terapia pode ajudar a atravessar transicoes com mais cuidado."
 pubDate: 2026-08-31
 category: "AUTOCONHECIMENTO"
-image: "/images/blog-liberdade.jpg"
+image: "/images/blog-optimized/blog-liberdade.webp"
 ---
 
 Mudar de fase pode parecer algo positivo visto de fora. Uma nova cidade, um novo trabalho, o fim de um relacionamento, uma mudanca na familia, uma decisao importante, a saida da casa dos pais, uma aposentadoria, uma maternidade, um casamento, uma separacao ou ate uma conquista muito desejada.

@@ -3,7 +3,7 @@ title: "Tristeza ou Depressao: Quando Procurar Ajuda Profissional"
 description: "Entenda diferencas importantes entre tristeza e depressao, sinais de alerta e quando buscar acompanhamento psicologico sem depender de autodiagnostico."
 pubDate: 2026-08-31
 category: "SAUDE MENTAL"
-image: "/images/depression-content.jpg"
+image: "/images/blog-optimized/depression-content.webp"
 ---
 
 Todo mundo sente tristeza em algum momento. Ela pode aparecer depois de uma perda, uma frustracao, uma conversa dificil, uma mudanca inesperada ou mesmo em fases de cansaco. A tristeza faz parte da vida emocional e, muitas vezes, ajuda a pessoa a reconhecer que algo teve importancia.

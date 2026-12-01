@@ -3,7 +3,7 @@ title: "Ansiedade: Sinais de Que Sua Mente Esta Pedindo Cuidado"
 description: "Entenda sinais comuns de ansiedade, quando eles merecem atencao e como a terapia pode ajudar a olhar para o que esta acontecendo com mais cuidado."
 pubDate: 2026-07-15
 category: "ANSIEDADE"
-image: "/images/blog-ansiedade.jpg"
+image: "/images/blog-optimized/blog-ansiedade.webp"
 ---
 
 A ansiedade faz parte da vida. Ela pode aparecer antes de uma conversa importante, de uma decisao dificil, de uma prova, de uma mudanca ou de uma situacao que exige preparo. Em certa medida, ela ajuda o corpo e a mente a ficarem atentos.

@@ -3,7 +3,7 @@ title: "Terapia para Adolescentes a Partir de 16 Anos: Quando Pode Ajudar"
 description: "Entenda quando a psicoterapia pode ajudar adolescentes a partir de 16 anos e como responsaveis podem apoiar esse comeco com cuidado."
 pubDate: 2026-08-12
 category: "ADOLESCENTES"
-image: "/images/blog-conversa.jpg"
+image: "/images/blog-optimized/blog-conversa.webp"
 ---
 
 A adolescencia costuma ser lembrada como uma fase de mudancas, mas essa frase pode esconder o tamanho do que acontece nesse periodo. O corpo muda, as relacoes mudam, as cobrancas aumentam, a vida escolar pesa, a identidade se reorganiza e a familia tambem precisa aprender novos jeitos de se aproximar.

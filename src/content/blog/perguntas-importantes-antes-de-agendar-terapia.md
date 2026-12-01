@@ -3,7 +3,7 @@ title: "Perguntas Importantes Antes de Agendar Terapia"
 description: "Veja perguntas praticas e subjetivas que podem ajudar antes de agendar terapia, desde formato e frequencia ate expectativas, vinculo e disponibilidade."
 pubDate: 2026-08-31
 category: "PRIMEIRA CONSULTA"
-image: "/images/blog-conversa.jpg"
+image: "/images/blog-optimized/blog-conversa.webp"
 ---
 
 Agendar terapia pode parecer uma decisao simples por fora: encontrar uma psicologa, mandar uma mensagem, combinar horario e comecar. Mas, por dentro, esse movimento costuma trazer muitas perguntas. Algumas sao praticas. Outras sao mais silenciosas: sera que estou pronta? O que vou falar? Como saber se essa profissional combina comigo? E se eu marcar e depois desistir?

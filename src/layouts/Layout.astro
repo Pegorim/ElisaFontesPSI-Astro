@@ -156,22 +156,17 @@ const structuredData = customSchemas.length
     </a>
 
     <script is:inline>
-      window.dataLayer = window.dataLayer || [];
+      // GA4 direto. Não duplicar o disparo no GTM.
       document.addEventListener('click', (event) => {
-        const target = event.target;
+        if (!(event.target instanceof Element) || typeof window.gtag !== 'function') return;
+        const link = event.target.closest('a[data-whatsapp-cta]');
+        if (!link || link.origin !== 'https://wa.me' || link.pathname !== '/5521987449887') return;
 
-        if (!(target instanceof Element)) return;
-
-        const link = target.closest('a[href*="wa.me/5521987449887"]');
-
-        if (!link) return;
-
-        window.dataLayer.push({
-          event: 'whatsapp_cta_click',
-          cta_id: link.dataset.whatsappCta || 'whatsapp_cta',
-          cta_text: link.textContent.trim().replace(/\s+/g, ' '),
-          page_path: window.location.pathname,
-          cta_href: link.href,
+        // A campanha é a da sessão no GA4, não a UTM do link de saída.
+        window.gtag('event', 'whatsapp_cta_click', {
+          send_to: 'G-6RJEY1WCFN',
+          cta_id: link.dataset.whatsappCta,
+          page_location: window.location.origin + window.location.pathname,
         });
       });
     </script>

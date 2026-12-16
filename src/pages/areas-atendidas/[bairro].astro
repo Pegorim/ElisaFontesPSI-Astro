@@ -17,7 +17,35 @@ export function getStaticPaths() {
 const { bairro } = Astro.props as { bairro: Bairro };
 const nearbyBairros = getBairrosByRegiao(bairro.regiao).filter((b) => b.slug !== bairro.slug);
 
-const isSaoFrancisco = bairro.slug === "sao-francisco";
+const localGuides = {
+  icarai: {
+    heading: 'Psicóloga para quem mora em Icaraí',
+    description: 'Mora em Icaraí? Elisa Fontes atende online ou no consultório em São Francisco, Niterói. Veja como escolher a modalidade e agendar a primeira sessão.',
+    question: 'Preciso sair de Icaraí para fazer terapia?',
+    answer: 'Só se preferir o encontro presencial. Nesse caso, o consultório fica em São Francisco, também na Zona Sul de Niterói. Para fazer a sessão em casa, escolha um horário em que você tenha privacidade para conversar por vídeo.',
+    href: '/terapia-online',
+    label: 'Como funciona a terapia online',
+  },
+  centro: {
+    heading: 'Psicóloga para quem mora ou trabalha no Centro de Niterói',
+    description: 'Trabalha ou mora no Centro de Niterói? Compare a terapia online com o atendimento presencial em São Francisco e consulte os horários de Elisa Fontes.',
+    question: 'Como encaixar a sessão na rotina de trabalho no Centro?',
+    answer: 'Se a ideia é ir direto do trabalho à consulta, considere o trajeto do Centro até São Francisco antes de combinar o horário. Se preferir evitar o deslocamento, você pode agendar uma videochamada para depois de chegar em casa.',
+    href: '/blog/perguntas-importantes-antes-de-agendar-terapia',
+    label: 'O que perguntar antes de agendar a terapia',
+  },
+  'sao-francisco': {
+    heading: 'Psicóloga em São Francisco, Niterói',
+    description: 'Consultório de Elisa Fontes em São Francisco, Niterói, na Avenida Rui Barbosa, 29, sala 213. Saiba como agendar a primeira consulta presencial pelo WhatsApp.',
+    question: 'Onde fica o consultório em São Francisco?',
+    answer: 'O endereço é Avenida Rui Barbosa, 29, sala 213, em São Francisco. Antes de ir, confirme o dia e o horário com Elisa pelo WhatsApp. Se for sua primeira consulta, você também pode tirar dúvidas sobre a dinâmica da sessão.',
+    href: '/atendimento-psicologico-sao-francisco-niteroi',
+    label: 'Como funciona a consulta presencial em São Francisco',
+  },
+};
+const guide = Object.hasOwn(localGuides, bairro.slug)
+  ? localGuides[bairro.slug as keyof typeof localGuides]
+  : undefined;
 const bairroImage = getBairroImage(bairro.slug, bairro.regiao);
 const bairroMapQuery = encodeURIComponent(`${bairro.name}, Niterói, RJ`);
 
@@ -25,7 +53,7 @@ const locationSchema = {
   "@context": "https://schema.org",
   "@type": ["Psychologist", "LocalBusiness"],
   "name": `${clinicalProfile.name} - Psicóloga em Niterói`,
-  "description": `Psicóloga com abordagem psicanalítica para jovens, adultos e idosos de ${bairro.name}, Niterói. Atendimento presencial e online.`,
+  "description": guide?.description ?? `Psicóloga com abordagem psicanalítica para jovens, adultos e idosos de ${bairro.name}, Niterói. Atendimento presencial e online.`,
   "url": `https://elisafontes.com.br/areas-atendidas/${bairro.slug}`,
   "telephone": "+55-21-98744-9887",
   "email": "psi.elisafontes@gmail.com",
@@ -78,8 +106,8 @@ const breadcrumbSchema = {
 ---
 
 <Layout
-  title={`Psicóloga em ${bairro.name}, Niterói | Elisa Fontes`}
-  description={`Psicóloga em ${bairro.name}, Niterói. Abordagem psicanalítica para jovens, adultos e idosos. Atendimento presencial e online. ${clinicalProfile.credential}.`}
+  title={guide ? `${guide.heading} | Elisa Fontes` : `Psicóloga em ${bairro.name}, Niterói | Elisa Fontes`}
+  description={guide?.description ?? `Psicóloga em ${bairro.name}, Niterói. Abordagem psicanalítica para jovens, adultos e idosos. Atendimento presencial e online. ${clinicalProfile.credential}.`}
   schema={[locationSchema, breadcrumbSchema]}
 >
   <Header />
@@ -101,11 +129,12 @@ const breadcrumbSchema = {
         <div>
           <p class="text-accent text-sm font-medium uppercase tracking-wider mb-3">{bairro.regiao} · Niterói, RJ</p>
           <h1 class="font-heading text-4xl md:text-5xl text-text-main mb-4">
-            Psicóloga em {bairro.name}
+            {guide?.heading ?? `Psicóloga em ${bairro.name}`}
           </h1>
           <p class="text-text-main/70 text-lg max-w-2xl mb-8">
-            {clinicalProfile.name} atende jovens, adultos e idosos de {bairro.name} com acompanhamento psicanalítico presencial e online.
-            {clinicalProfile.credential}.
+            {guide
+              ? `${clinicalProfile.name} atende jovens, adultos e idosos por videochamada ou no consultório em São Francisco, Niterói.`
+              : `${clinicalProfile.name} atende jovens, adultos e idosos de ${bairro.name} com acompanhamento psicanalítico presencial e online.`} {clinicalProfile.credential}.
           </p>
           <a
             href="https://wa.me/5521987449887?text=Ol%C3%A1%2C%20Elisa!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o."
@@ -141,13 +170,23 @@ const breadcrumbSchema = {
         <!-- Article -->
         <article class="article-content md:col-span-2 max-w-none">
 
-          <h2>Atendimento psicológico para quem mora em {bairro.name}</h2>
-          <p>
-            Se você mora em {bairro.name} e está buscando apoio psicológico profissional, Elisa Fontes oferece
-            atendimento presencial e online com abordagem psicanalítica.
-            Elisa acolhe jovens, adultos e idosos que enfrentam questões emocionais, dificuldades
-            nos relacionamentos e situações que causam sofrimento na vida pessoal e profissional.
-          </p>
+          {guide ? (
+            <>
+              <h2>{guide.question}</h2>
+              <p>{guide.answer}</p>
+              <p><a href={guide.href}>{guide.label}</a></p>
+            </>
+          ) : (
+            <>
+              <h2>Atendimento psicológico para quem mora em {bairro.name}</h2>
+              <p>
+                Se você mora em {bairro.name} e está buscando apoio psicológico profissional, Elisa Fontes oferece
+                atendimento presencial e online com abordagem psicanalítica.
+                Elisa acolhe jovens, adultos e idosos que enfrentam questões emocionais, dificuldades
+                nos relacionamentos e situações que causam sofrimento na vida pessoal e profissional.
+              </p>
+            </>
+          )}
 
           <h2>Como funciona o atendimento</h2>
           <p>
@@ -157,13 +196,13 @@ const breadcrumbSchema = {
             com Elisa para explorar o que mais importa na sua vida.
           </p>
           <p>
-            Elisa atende pacientes de {bairro.name} de duas formas:
+            Elisa atende pacientes {bairro.slug === 'centro' ? 'do Centro' : `de ${bairro.name}`} de duas formas:
           </p>
           <ul>
             <li>
-              <strong>Presencial</strong> — no consultório em São Francisco, Niterói (Rua Rui Barbosa, 29 - Sala 213),
+              <strong>Presencial</strong> — no consultório em São Francisco, Niterói (Avenida Rui Barbosa, 29 - Sala 213),
               de segunda a sábado, das 10h às 20h.
-              {!isSaoFrancisco && ` ${bairro.name} tem fácil acesso a São Francisco via transporte público e carro.`}
+              {!guide && ` ${bairro.name} tem fácil acesso a São Francisco via transporte público e carro.`}
             </li>
             <li>
               <strong>Online</strong> — atendimento por videochamada, com toda a flexibilidade de horário e localização.
@@ -198,7 +237,7 @@ const breadcrumbSchema = {
           <!-- Contact Card -->
           <div class="bg-white p-6 rounded-lg border border-stone-100 shadow-sm">
             <h3 class="font-heading text-lg text-text-main mb-4">Fale com Elisa</h3>
-            <p class="text-sm text-text-main/70 mb-4">Atendendo pacientes de {bairro.name} e toda Niterói.</p>
+            <p class="text-sm text-text-main/70 mb-4">Atendendo pacientes {bairro.slug === 'centro' ? 'do Centro' : `de ${bairro.name}`} e toda Niterói.</p>
             <a
               href="https://wa.me/5521987449887?text=Ol%C3%A1%2C%20Elisa!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20agendar%20uma%20sess%C3%A3o."
               class="block text-center bg-[#25D366] text-white px-4 py-3 rounded-sm font-medium hover:bg-[#1ebe5b] transition-colors text-sm mb-3"
@@ -214,7 +253,7 @@ const breadcrumbSchema = {
           <!-- Office Info -->
           <div class="bg-white p-6 rounded-lg border border-stone-100 shadow-sm">
             <h3 class="font-medium text-text-main mb-3">Consultório São Francisco</h3>
-            <p class="text-sm text-text-main/70 mb-1">Rua Rui Barbosa, 29 - Sala 213</p>
+            <p class="text-sm text-text-main/70 mb-1">Avenida Rui Barbosa, 29 - Sala 213</p>
             <p class="text-sm text-text-main/70 mb-1">São Francisco, Niterói - RJ</p>
             <p class="text-sm text-text-main/70">Seg a Sáb, 10h–20h</p>
           </div>

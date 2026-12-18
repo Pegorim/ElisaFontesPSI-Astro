@@ -97,7 +97,7 @@ Um processo terapeutico serio respeita a singularidade de cada pessoa. Ele pode 
 
 Elisa Fontes e psicologa clinica em Niteroi, com atendimento presencial em Sao Francisco e atendimento online. Sua pratica e orientada por uma escuta cuidadosa, com base na psicanalise e na experiencia clinica acumulada ao longo da trajetoria profissional.
 
-O consultorio fica na Rua Rui Barbosa, 29 - Sala 213, em Sao Francisco, Niteroi. Para quem esta avaliando comecar terapia, o primeiro contato pode servir para tirar duvidas sobre formato de atendimento, disponibilidade e como funciona o processo.
+O consultorio fica na Avenida Rui Barbosa, 29 - Sala 213, em Sao Francisco, Niteroi. Para quem esta avaliando comecar terapia, o primeiro contato pode servir para tirar duvidas sobre formato de atendimento, disponibilidade e como funciona o processo.
 
 Voce tambem pode ver a pagina de [Psicologa em Niteroi](/psicologa-em-niteroi), entender como funciona a [terapia online](/terapia-online), conhecer mais sobre a profissional na pagina [Sobre Elisa Fontes](/sobre) ou acessar a pagina de [Contato e agendamento](/contato).
 

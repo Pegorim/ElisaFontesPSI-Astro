@@ -1,4 +1,5 @@
 ---
+import { version } from "../../package.json";
 import WhatsAppButton from './WhatsAppButton.astro';
 import { clinicalProfile } from '../data/clinicalProfile';
 
@@ -31,7 +32,7 @@ const links = [
     <div>
       <h2 class="text-sm font-semibold uppercase tracking-[0.18em] text-accent/80">Atendimento</h2>
       <ul class="mt-4 space-y-3 text-text-main/75">
-        <li>Rua Rui Barbosa, 29 - Sala 213</li>
+        <li>Avenida Rui Barbosa, 29 - Sala 213</li>
         <li>São Francisco, Niterói - RJ</li>
         <li>Segunda a sábado, 10h às 20h</li>
         <li>Online para todo o Brasil</li>
@@ -53,7 +54,7 @@ const links = [
   </div>
 
   <div class="mx-auto mt-10 flex max-w-7xl flex-col gap-3 border-t border-text-main/10 pt-6 text-sm text-text-main/55 md:flex-row md:items-center md:justify-between">
-    <p>© {new Date().getFullYear()} Elisa Fontes Psicologia.</p>
+    <p>© {new Date().getFullYear()} Elisa Fontes Psicologia. · v{version}</p>
     <p>Site informativo. Atendimento psicológico mediante agendamento.</p>
   </div>
 </footer>

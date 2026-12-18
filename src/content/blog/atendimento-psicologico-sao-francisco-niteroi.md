@@ -31,7 +31,7 @@ Esse ponto e especialmente importante para quem ja se sente sobrecarregado. Se c
 
 Sao Francisco e um bairro conhecido de Niteroi, com circulacao de pessoas que moram ou trabalham na regiao da zona sul da cidade. Para quem vem de bairros proximos, o deslocamento pode ser mais simples do que ir para areas mais movimentadas em determinados horarios.
 
-O consultorio de Elisa Fontes fica na Rua Rui Barbosa, 29 - Sala 213, em Sao Francisco, Niteroi. Antes de agendar, vale confirmar diretamente a disponibilidade presencial, horarios abertos e orientacoes praticas para chegada.
+O consultorio de Elisa Fontes fica na Avenida Rui Barbosa, 29 - Sala 213, em Sao Francisco, Niteroi. Antes de agendar, vale confirmar diretamente a disponibilidade presencial, horarios abertos e orientacoes praticas para chegada.
 
 Tambem e importante lembrar que endereco sozinho nao define a qualidade do atendimento. Ele e apenas uma parte da decisao. A escuta clinica, a forma de trabalho, os combinados e a possibilidade de vinculo tambem precisam ser considerados.
 
